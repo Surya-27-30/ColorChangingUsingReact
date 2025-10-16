@@ -1,13 +1,81 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+header{
+  color: blue;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 20px;
+  padding: auto;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.square{
+  height: 200px;
+  width: 200px;
+  border: 2px solid black;
+  margin: auto;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.square p{
+  text-align: center;
+}
+
+form{
+  width: 200px;
+}
+
+label{
+  position: absolute;
+  left: -99999px;
+}
+
+button{
+  padding: auto;
+  border: blue;
+  background-color: lightgrey;
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+form {
+  width: fit-content;   /* shrink-wrap around input + button */
+  margin: 20px auto;    /* center horizontally */
+  text-align: center;   /* center inline elements inside form */
+}
+
+input {
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 140px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 15px;   /* replace auto with proper padding */
+  border: none;         /* fix border */
+  background-color: lightgrey;
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+
+  /* Flexbox to center content */
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  height: 100vh;           /* full viewport height */
+  text-align: center;
 }
